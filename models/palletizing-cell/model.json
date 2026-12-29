@@ -1,0 +1,16 @@
+{
+  "name": { "en": "Palletizing cell", "zh-CN": "码垛单元" },
+  "model": "PZ-2400",
+  "tags": ["machine", "robot", "palletizing"],
+  "motion": true,
+  "recordedRun": true,
+  "aiGenerated": false,
+  "credit": "Palletizing cell PZ-2400 by Yi Xian, Kinemate",
+  "licence": "CC-BY-4.0",
+  "edition": 1,
+  "zip": {
+    "size": 30043118,
+    "sha256": "38dab372a46cb0603df5de9b3407144df6a7e81a409f6c87b5d11effad7cd9ad",
+    "unpacked": 185366820
+  }
+}
