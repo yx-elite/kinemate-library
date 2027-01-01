@@ -6,7 +6,13 @@
   "licence": "CC-BY-4.0",
   "credit": "Telescopic AMR TA-600 by Yi Xian, Kinemate",
   "parts": 3054,
+  "motions": 1,
   "tags": { "kind": "vehicle", "job": ["material-handling"], "has": ["lift", "telescopic-forks"] },
   "picture": "vehicle",
-  "edition": 1
+  "edition": 2,
+  "zip": {
+    "size": 7580919,
+    "sha256": "9e53807274c71acd515854b833a20ef0b66a2c599cee3265f63d8c978f59794a",
+    "unpacked": 38434344
+  }
 }

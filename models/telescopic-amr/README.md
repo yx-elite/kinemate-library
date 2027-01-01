@@ -13,6 +13,8 @@ A vehicle with no driver takes a pallet from the floor with its telescopic forks
 
 [**Download the vehicle**](https://github.com/yx-elite/kinemate-library/releases/download/telescopic-amr-1/telescopic-amr-ta600.step) (STEP, 28 MB). The rack, the pallets and the charging place are in the same file · 3,054 parts
 
+Kinemate 0.1.1 and newer download their own file, `telescopic-amr.kinemate.zip` (8 MB), by themselves: open **Library** in the sidebar. It has the motion too.
+
 ## Close up
 
 <table>
@@ -50,4 +52,5 @@ A vehicle with no driver takes a pallet from the floor with its telescopic forks
 
 ## Editions
 
+- **[Edition 2](https://github.com/yx-elite/kinemate-library/releases/tag/telescopic-amr-2)** · 1 January 2027 · The file for Kinemate, with its motion. The STEP file is that of edition 1
 - **[Edition 1](https://github.com/yx-elite/kinemate-library/releases/tag/telescopic-amr-1)** · 1 January 2027 · The first edition

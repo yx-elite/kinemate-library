@@ -1,4 +1,5 @@
 {
+  "kind": "machine",
   "name": { "en": "Rotary assembly machine", "zh-CN": "转盘装配设备" },
   "model": "RA-800",
   "about": { "en": "Assembles a regulator every 4.5 s", "zh-CN": "每 4.5 秒装配一个调压阀" },
@@ -6,8 +7,14 @@
   "licence": "CC-BY-4.0",
   "credit": "Rotary assembly machine RA-800 by Yi Xian, Kinemate",
   "parts": 4215,
+  "motions": 3,
   "designs": 2,
   "tags": { "kind": "machine", "job": ["assembly"], "has": ["rotary-table", "conveyor"] },
   "picture": "machine",
-  "edition": 1
+  "edition": 2,
+  "zip": {
+    "size": 17069658,
+    "sha256": "5b61546c801b987e59ce82554b0e8392034de79813a5d252c92eefd35d5aee6f",
+    "unpacked": 79634456
+  }
 }

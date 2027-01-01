@@ -53,7 +53,7 @@
     <td>
       <h3><a href="models/rotary-assembly">Rotary assembly machine RA-800</a></h3>
       A round table with eight stations puts a small air pressure regulator together.<br><br>
-      4,215 parts · two designs to compare<br><br>
+      4,215 parts · two designs to compare · three cycles<br><br>
       <b><a href="https://github.com/yx-elite/kinemate-library/releases/tag/rotary-assembly-1">Download</a></b> · <a href="models/rotary-assembly">Details</a>
     </td>
   </tr>
@@ -69,7 +69,7 @@
     <td>
       <h3><a href="models/telescopic-amr">Telescopic AMR TA-600</a></h3>
       A vehicle with no driver takes a pallet from the floor and puts it into a low rack.<br><br>
-      3,054 parts · with rack and pallets<br><br>
+      3,054 parts · with rack, pallets and motion<br><br>
       <b><a href="https://github.com/yx-elite/kinemate-library/releases/tag/telescopic-amr-1">Download</a></b> · <a href="models/telescopic-amr">Details</a>
     </td>
   </tr>
@@ -79,7 +79,7 @@ More models are coming.
 
 ## Use a model
 
-- **In Kinemate:** choose **Try the sample machine** on the welcome page, or **Getting started** in your menu. The app downloads the palletizing cell by itself. For another model, download its STEP file and import it.
+- **In Kinemate:** choose **Try the sample machine** on the welcome page, or **Getting started** in your menu. The app downloads the palletizing cell by itself. From Kinemate 0.1.1 on, all models are in **Library**, in the sidebar.
 - **In a CAD program:** open the model's page, download its STEP file and import it.
 
 ## Licence and credit
