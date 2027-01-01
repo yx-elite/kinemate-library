@@ -1,0 +1,12 @@
+{
+  "name": { "en": "Telescopic AMR", "zh-CN": "伸缩货叉 AMR" },
+  "model": "TA-600",
+  "about": { "en": "Lifts pallets into low racks", "zh-CN": "将托盘放入低位货架" },
+  "author": "Yi Xian, Kinemate",
+  "licence": "CC-BY-4.0",
+  "credit": "Telescopic AMR TA-600 by Yi Xian, Kinemate",
+  "parts": 3054,
+  "tags": { "kind": "vehicle", "job": ["material-handling"], "has": ["lift", "telescopic-forks"] },
+  "picture": "vehicle",
+  "edition": 1
+}

@@ -1,0 +1,19 @@
+{
+ "kind": [
+  { "id": "cell", "name": { "en": "Cell", "zh-CN": "单元" } },
+  { "id": "machine", "name": { "en": "Machine", "zh-CN": "单机" } },
+  { "id": "vehicle", "name": { "en": "Vehicle", "zh-CN": "车辆" } }
+ ],
+ "job": [
+  { "id": "material-handling", "name": { "en": "Material handling", "zh-CN": "物料搬运" } },
+  { "id": "palletizing", "name": { "en": "Palletizing", "zh-CN": "码垛" } },
+  { "id": "assembly", "name": { "en": "Assembly", "zh-CN": "装配" } }
+ ],
+ "has": [
+  { "id": "robot", "name": { "en": "Robot", "zh-CN": "机器人" } },
+  { "id": "conveyor", "name": { "en": "Conveyor", "zh-CN": "输送机" } },
+  { "id": "rotary-table", "name": { "en": "Rotary table", "zh-CN": "转盘" } },
+  { "id": "lift", "name": { "en": "Lift", "zh-CN": "升降机" } },
+  { "id": "telescopic-forks", "name": { "en": "Telescopic forks", "zh-CN": "伸缩货叉" } }
+ ]
+}
